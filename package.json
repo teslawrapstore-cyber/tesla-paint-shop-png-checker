@@ -1,0 +1,36 @@
+{
+  "name": "tesla-paint-shop-png-checker",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & ESM validator for Tesla Paint Shop custom wrap PNG files and USB /Wraps folders (Model Y Juniper, Model 3 Highland, Cybertruck, Model S/X).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "bin": {
+    "tesla-wrap-check": "./bin/tesla-wrap-check.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/checker.test.mjs"
+  },
+  "keywords": [
+    "tesla",
+    "tesla-paint-shop",
+    "tesla-wrap",
+    "cybertruck",
+    "model-y",
+    "model-3",
+    "png",
+    "validator",
+    "cli"
+  ],
+  "homepage": "https://teslawrapstore.com/tesla-wrap-png-checker/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/teslawrapstore-cyber/tesla-paint-shop-png-checker.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
